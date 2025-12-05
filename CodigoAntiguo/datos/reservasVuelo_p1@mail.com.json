@@ -1,0 +1,12 @@
+[
+    {
+        "correo": "p1@mail.com",
+        "vuelo": {
+            "destino": "CDMX",
+            "fecha": "2025-09-22",
+            "hora": "13:00",
+            "origen": "TJ",
+            "precio": 1000.0
+        }
+    }
+]

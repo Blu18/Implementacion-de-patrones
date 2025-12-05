@@ -1,0 +1,16 @@
+[
+    {
+        "hotel": {
+            "ciudad": "Ensenada",
+            "nombre": "Torre Lucerna",
+            "precioPorNoche": 2881.0
+        }
+    },
+    {
+        "hotel": {
+            "ciudad": "CDMX",
+            "nombre": "Segovia Regency",
+            "precioPorNoche": 796.0
+        }
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "contrasena": "1234",
+        "correo": "p1@mail.com",
+        "nombre": "prueba",
+        "tipo": "usuario"
+    },
+    {
+        "contrasena": "1234",
+        "correo": "admin@mail.com",
+        "nombre": "admin",
+        "tipo": "admin"
+    },
+    {
+        "contrasena": "1234",
+        "correo": "p2@mail.com",
+        "nombre": "prueba2",
+        "tipo": "usuario"
+    },
+    {
+        "contrasena": "1234",
+        "correo": "admin2@mail.com",
+        "nombre": "admin2",
+        "tipo": "admin"
+    }
+]

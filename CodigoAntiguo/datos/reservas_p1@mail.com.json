@@ -1,0 +1,218 @@
+[
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Cancun",
+                "nombre": "Hotel Paraiso",
+                "precioPorNoche": 1500.0
+            },
+            "precioTotal": 4500.0,
+            "vuelo": {
+                "destino": "Cancun",
+                "fecha": "2025-07-01",
+                "hora": "09:00",
+                "origen": "CDMX",
+                "precio": 3000.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Cancun",
+                "nombre": "Hotel Paraiso",
+                "precioPorNoche": 1500.0
+            },
+            "precioTotal": 4500.0,
+            "vuelo": {
+                "destino": "Cancun",
+                "fecha": "2025-07-01",
+                "hora": "09:00",
+                "origen": "CDMX",
+                "precio": 3000.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Cancun",
+                "nombre": "Hotel Paraiso",
+                "precioPorNoche": 1500.0
+            },
+            "precioTotal": 4500.0,
+            "vuelo": {
+                "destino": "Cancun",
+                "fecha": "2025-07-01",
+                "hora": "09:00",
+                "origen": "CDMX",
+                "precio": 3000.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Cancun",
+                "nombre": "Hotel Paraiso",
+                "precioPorNoche": 1500.0
+            },
+            "precioTotal": 4500.0,
+            "vuelo": {
+                "destino": "Cancun",
+                "fecha": "2025-07-01",
+                "hora": "09:00",
+                "origen": "CDMX",
+                "precio": 3000.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Guadalajara",
+                "nombre": "Hotel Minerva",
+                "precioPorNoche": 1200.0
+            },
+            "precioTotal": 3400.0,
+            "vuelo": {
+                "destino": "Guadalajara",
+                "fecha": "2025-07-10",
+                "hora": "12:30",
+                "origen": "CDMX",
+                "precio": 2200.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Cancun",
+                "nombre": "Hotel Paraiso",
+                "precioPorNoche": 1500.0
+            },
+            "precioTotal": 4500.0,
+            "vuelo": {
+                "destino": "Cancun",
+                "fecha": "2025-07-01",
+                "hora": "09:00",
+                "origen": "CDMX",
+                "precio": 3000.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Los Cabos",
+                "nombre": "Resort Cabo Azul",
+                "precioPorNoche": 1800.0
+            },
+            "precioTotal": 5000.0,
+            "vuelo": {
+                "destino": "Los Cabos",
+                "fecha": "2025-07-05",
+                "hora": "14:00",
+                "origen": "CDMX",
+                "precio": 3200.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Los Cabos",
+                "nombre": "Resort Cabo Azul",
+                "precioPorNoche": 1800.0
+            },
+            "precioTotal": 5000.0,
+            "vuelo": {
+                "destino": "Los Cabos",
+                "fecha": "2025-07-05",
+                "hora": "14:00",
+                "origen": "CDMX",
+                "precio": 3200.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Guadalajara",
+                "nombre": "Mision",
+                "precioPorNoche": 958.0
+            },
+            "precioTotal": 4458.0,
+            "vuelo": {
+                "destino": "GDL",
+                "fecha": "2025-08-18",
+                "hora": "5:30",
+                "origen": "TJ",
+                "precio": 3500.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Cancun",
+                "nombre": "Hotel Coral Beach",
+                "precioPorNoche": 1800.0
+            },
+            "precioTotal": 5000.0,
+            "vuelo": {
+                "destino": "Cancun",
+                "fecha": "2025-07-01",
+                "hora": "09:00",
+                "origen": "CDMX",
+                "precio": 3200.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Guadalajara",
+                "nombre": "Mision",
+                "precioPorNoche": 958.0
+            },
+            "precioTotal": 4458.0,
+            "vuelo": {
+                "destino": "GDL",
+                "fecha": "2025-08-18",
+                "hora": "5:30",
+                "origen": "TJ",
+                "precio": 3500.0
+            }
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Guadalajara",
+                "nombre": "Hotel Minerva",
+                "precioPorNoche": 1200.0
+            },
+            "precioTotal": 3400.0,
+            "vuelo": {
+                "destino": "Guadalajara",
+                "fecha": "2025-07-10",
+                "hora": "12:30",
+                "origen": "CDMX",
+                "precio": 2200.0
+            }
+        }
+    }
+]
