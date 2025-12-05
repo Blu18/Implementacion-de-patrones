@@ -1,0 +1,38 @@
+[
+    {
+        "correo": "p1@mail.com",
+        "dias": 3,
+        "hotel": {
+            "ciudad": "Ensenada",
+            "nombre": "Torre Lucerna",
+            "precioPorNoche": 2881.0
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "dias": 4,
+        "hotel": {
+            "ciudad": "CDMX",
+            "nombre": "Segovia Regency",
+            "precioPorNoche": 796.0
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "dias": 1,
+        "hotel": {
+            "ciudad": "CDMX",
+            "nombre": "Segovia Regency",
+            "precioPorNoche": 796.0
+        }
+    },
+    {
+        "correo": "p1@mail.com",
+        "dias": 1,
+        "hotel": {
+            "ciudad": "Ensenada",
+            "nombre": "Torre Lucerna",
+            "precioPorNoche": 2881.0
+        }
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "correo": "usuario",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Guadalajara",
+                "nombre": "Mision",
+                "precioPorNoche": 958.0
+            },
+            "precioTotal": 4458.0,
+            "vuelo": {
+                "destino": "GDL",
+                "fecha": "2025-08-18",
+                "hora": "5:30",
+                "origen": "TJ",
+                "precio": 3500.0
+            }
+        }
+    }
+]

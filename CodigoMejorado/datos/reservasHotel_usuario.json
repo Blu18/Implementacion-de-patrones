@@ -1,0 +1,11 @@
+[
+    {
+        "correo": "usuario",
+        "dias": 1,
+        "hotel": {
+            "ciudad": "CDMX",
+            "nombre": "Segovia Regency",
+            "precioPorNoche": 796.0
+        }
+    }
+]

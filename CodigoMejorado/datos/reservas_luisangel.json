@@ -1,0 +1,20 @@
+[
+    {
+        "correo": "luisangel",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Guadalajara",
+                "nombre": "Hotel Minerva",
+                "precioPorNoche": 1200.0
+            },
+            "precioTotal": 3400.0,
+            "vuelo": {
+                "destino": "Guadalajara",
+                "fecha": "2025-07-10",
+                "hora": "12:30",
+                "origen": "CDMX",
+                "precio": 2200.0
+            }
+        }
+    }
+]

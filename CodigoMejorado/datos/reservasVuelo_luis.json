@@ -1,0 +1,12 @@
+[
+    {
+        "correo": "luis",
+        "vuelo": {
+            "destino": "TJ",
+            "fecha": "2025-09-27",
+            "hora": "20:30",
+            "origen": "CDMX",
+            "precio": 950.0
+        }
+    }
+]

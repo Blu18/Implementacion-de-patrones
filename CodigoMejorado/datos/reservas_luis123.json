@@ -1,0 +1,20 @@
+[
+    {
+        "correo": "luis123",
+        "paquete": {
+            "hotel": {
+                "ciudad": "Cancun",
+                "nombre": "Hotel Paraiso",
+                "precioPorNoche": 1500.0
+            },
+            "precioTotal": 4500.0,
+            "vuelo": {
+                "destino": "Cancun",
+                "fecha": "2025-07-01",
+                "hora": "09:00",
+                "origen": "CDMX",
+                "precio": 3000.0
+            }
+        }
+    }
+]

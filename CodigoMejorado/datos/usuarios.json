@@ -1,0 +1,74 @@
+[
+    {
+        "contrasena": "1234",
+        "correo": "p1@mail.com",
+        "nombre": "prueba",
+        "tipo": "usuario"
+    },
+    {
+        "contrasena": "1234",
+        "correo": "admin@mail.com",
+        "nombre": "admin",
+        "tipo": "admin"
+    },
+    {
+        "contrasena": "1234",
+        "correo": "p2@mail.com",
+        "nombre": "prueba2",
+        "tipo": "usuario"
+    },
+    {
+        "contrasena": "1234",
+        "correo": "admin2@mail.com",
+        "nombre": "admin2",
+        "tipo": "admin"
+    },
+    {
+        "contrasena": "123",
+        "correo": "luisangel",
+        "nombre": "luisangel",
+        "tipo": "admin"
+    },
+    {
+        "contrasena": "luis",
+        "correo": "luis",
+        "nombre": "luis",
+        "tipo": "usuario"
+    },
+    {
+        "contrasena": "luis123",
+        "correo": "luis",
+        "nombre": "luis123",
+        "tipo": "admin"
+    },
+    {
+        "contrasena": "luis123",
+        "correo": "luis123",
+        "nombre": "luis123",
+        "tipo": "admin"
+    },
+    {
+        "contrasena": "usuario",
+        "correo": "usuario",
+        "nombre": "usuario",
+        "tipo": "usuario"
+    },
+    {
+        "contrasena": "admin",
+        "correo": "admin",
+        "nombre": "admin",
+        "tipo": "admin"
+    },
+    {
+        "contrasena": "12345",
+        "correo": "p1@mail.com",
+        "nombre": "Diego",
+        "tipo": "usuario"
+    },
+    {
+        "contrasena": "12345",
+        "correo": "p2@mail.com",
+        "nombre": "Diego",
+        "tipo": "admin"
+    }
+]
